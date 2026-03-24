@@ -1,0 +1,51 @@
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.4rem;
+  padding-top: 3.2rem;
+}
+
+.logoLink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 4.2rem;
+
+  text-decoration: none;
+
+
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  gap: 0.4rem;
+
+  transition: all 0.2s ease-in-out;
+}
+
+
+.logoLink:hover {
+  transform: scale(1.05);
+  filter: brightness(120%);
+}
+
+/* Ícone */
+.logoLink svg {
+  width: 6.4rem;
+  height: 6.4rem;
+
+  /* Cor do ícone com gradiente */
+  color: var(--primary);
+
+  transition: all 0.2s ease-in-out;
+}
+
+.logoLink:hover svg {
+  transform: rotate(5deg) scale(1.1);
+  color: var(--primary-light);
+}

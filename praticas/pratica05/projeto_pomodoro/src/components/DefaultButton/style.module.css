@@ -1,0 +1,63 @@
+/* Estilo Base do Botão */
+.button {
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 24rem;
+  padding: 1rem;
+
+  border-radius: 1rem;
+  margin: 4.8rem 0;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease-in-out;
+
+  /* efeito glass + profundidade */
+  backdrop-filter: blur(6px);
+}
+
+/* Ícone */
+.button svg {
+  width: 3.2rem;
+  height: 3.2rem;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Hover geral */
+.button:hover {
+  transform: translateY(-4px) scale(1.03);
+}
+
+/* Clique */
+.button:active {
+  transform: scale(0.95);
+}
+
+/* --- Botão Verde (roxo no seu tema) --- */
+.green {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: var(--text-over-primary);
+
+  box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
+}
+
+.green:hover {
+  box-shadow: 0 8px 25px rgba(244, 114, 182, 0.6);
+  filter: brightness(110%);
+}
+
+/* --- Botão Vermelho --- */
+.red {
+  background: linear-gradient(135deg, #f43f5e, #fb7185);
+  color: var(--text-over-error);
+
+  box-shadow: 0 4px 15px rgba(244, 63, 94, 0.4);
+}
+
+.red:hover {
+  box-shadow: 0 8px 25px rgba(251, 113, 133, 0.6);
+  filter: brightness(110%);
+}

@@ -1,0 +1,40 @@
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+}
+
+.menuLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: var(--text-over-primary);
+
+  padding: 1.2rem;
+  border-radius: 1rem;
+
+  transition: all 0.2s ease-in-out;
+
+  /* efeito glass leve */
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+}
+
+.menuLink:hover {
+  transform: translateY(-4px) scale(1.05);
+  filter: brightness(110%);
+  box-shadow: 0 8px 25px rgba(244, 114, 182, 0.5);
+}
+
+.menuLink:active {
+  transform: scale(0.95);
+}
+
+.menuLink svg {
+  width: 2.4rem;
+  height: 2.4rem;
+}
