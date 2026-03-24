@@ -1,0 +1,46 @@
+.input {
+  background-color: rgba(255, 255, 255, 0.05);
+  text-align: center;
+  font-size: 1.8rem;
+  padding: 1rem;
+  color: var(--text-default);
+
+  border: 0.2rem solid transparent;
+  border-bottom: 0.2rem solid var(--primary);
+
+  border-radius: 0.6rem;
+
+  outline: none;
+
+  transition: all 0.2s ease-in-out;
+
+  /* efeito glass */
+  backdrop-filter: blur(6px);
+}
+
+/* Foco */
+.input:focus {
+  border: 0.2rem solid var(--primary);
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.5); /* glow roxo */
+  transform: scale(1.03);
+}
+
+/* Placeholder */
+.input::placeholder {
+  color: var(--gray-400);
+  font-size: 1.4rem;
+  font-style: italic;
+}
+
+/* Desabilitado */
+.input:disabled {
+  border-bottom: 0.2rem solid var(--disabled);
+  color: var(--text-muted);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Hover leve */
+.input:hover:not(:disabled) {
+  border-bottom: 0.2rem solid var(--primary-light);
+}

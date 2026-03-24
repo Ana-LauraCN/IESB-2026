@@ -2,6 +2,11 @@ import { Container } from './components/Conteiner';
 import { Logo } from './components/Logo';
 import { Menu } from './components/Menu';
 import { CountDown } from './components/CountDown';
+import { DefaultInput } from './components/DefaultInput';
+import { Cycles } from './components/Cycles';
+import { DefaultButton } from './components/DefaultButton';
+import { PlayCircleIcon } from 'lucide-react';
+import { Footer } from './components/Footer'; // <-- Importado!
 
 import './styles/theme.css';
 import './styles/global.css';
@@ -12,40 +17,42 @@ export function App() {
       <Container>
         <Logo />
       </Container>
-
       <Container>
         <Menu />
       </Container>
-
       <Container>
         <CountDown />
       </Container>
 
-      {/* Nossa nova estrutura de formulário */}
       <Container>
         <form className='form' action=''>
-          {/* Grupo 1: Label e Input */}
           <div className='formRow'>
-            <label htmlFor='meuInput'>task</label>
-            <input id='meuInput' type='text' />
+            <DefaultInput
+              labelText='task'
+              id='meuInput'
+              type='text'
+              placeholder='Digite algo'
+            />
           </div>
 
-          {/* Grupo 2: Texto de apoio */}
           <div className='formRow'>
             <p>Lorem ipsum dolor sit amet.</p>
           </div>
 
-          {/* Grupo 3: Ciclos */}
           <div className='formRow'>
-            <p>Ciclos</p>
-            <p>0 0 0 0 0 0 0</p>
+            <Cycles />
           </div>
 
-          {/* Grupo 4: Botão */}
           <div className='formRow'>
-            <button>Enviar</button>
+            {/* Mantivemos apenas o botão principal de Play */}
+            <DefaultButton icon={<PlayCircleIcon />} />
           </div>
         </form>
+      </Container>
+
+      {/* Nosso novo rodapé entra aqui, no seu próprio Container! */}
+      <Container>
+        <Footer />
       </Container>
     </>
   );
