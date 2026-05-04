@@ -1,44 +1,77 @@
+/* =========================
+   🌙 TEMA PADRÃO (DARK)
+========================= */
 :root {
-  
-    --gray-100: #f4f5fb;
-    --gray-200: #e1e4f2;
-    --gray-300: #c2c7e0;
-    --gray-400: #8a91b8;
-    --gray-500: #5c628a;
-    --gray-600: #3c4166;
-    --gray-700: #2a2f4f;
-    --gray-800: #1a1f36;
-    --gray-900: #0b0f1f; 
+  /* Escala de cinza */
+  --gray-100: #f4f5fb;
+  --gray-200: #e1e4f2;
+  --gray-300: #c2c7e0;
+  --gray-400: #8a91b8;
+  --gray-500: #5c628a;
+  --gray-600: #3c4166;
+  --gray-700: #2a2f4f;
+  --gray-800: #1a1f36;
+  --gray-900: #0b0f1f;
 
- 
-    --primary-light: #f472b6;  
-    --primary: #a855f7;        
-    --primary-dark: #6d28d9;  
+  /* Cores principais */
+  --primary-light: #f472b6;
+  --primary: #a855f7;
+  --primary-dark: #6d28d9;
 
-    /* Links */
-    --link-color: #818cf8;    
-    --link-hover: #6366f1;
+  /* Links */
+  --link-color: #818cf8;
+  --link-hover: #6366f1;
 
-    /* Estados */
-    --success: #22c55e;
-    --warning: #facc15;
-    --error: #f43f5e;         
-    --info: #38bdf8;
+  /* Estados */
+  --success: #22c55e;
+  --warning: #facc15;
+  --error: #f43f5e;
+  --info: #38bdf8;
 
-    /* Texto sobre cores */
-    --text-over-primary: #ffffff;
-    --text-over-primary-dark: #ffffff;
-    --text-over-primary-light: #0b0f1f;
-    --text-over-success: #0b0f1f;
-    --text-over-warning: #0b0f1f;
-    --text-over-error: #ffffff;
-    --text-over-info: #0b0f1f;
+  /* Texto sobre cores */
+  --text-over-primary: #ffffff;
+  --text-over-primary-dark: #ffffff;
+  --text-over-primary-light: #0b0f1f;
+  --text-over-success: #0b0f1f;
+  --text-over-warning: #0b0f1f;
+  --text-over-error: #ffffff;
+  --text-over-info: #0b0f1f;
 
-    /* Texto padrão */
-    --text-default: #f4f5fb;  
-    --text-muted: #a1a8c9;
+  /* Texto padrão */
+  --text-default: #f4f5fb;
+  --text-muted: #a1a8c9;
 
-    /* Disabled */
-    --disabled: #5c628a;
-    --text-disabled: #a1a8c9;
+  /* Disabled */
+  --disabled: #5c628a;
+  --text-disabled: #a1a8c9;
+}
+
+/* =========================
+   ☀️ TEMA LIGHT
+========================= */
+:root[data-theme='light'] {
+  --gray-100: #0a0f1a;
+  --gray-200: #181f2e;
+  --gray-300: #272f43;
+  --gray-400: #363d56;
+  --gray-500: #454f6a;
+  --gray-600: #555f7d;
+  --gray-700: #aab3cc;
+  --gray-800: #cdd3e1;
+  --gray-900: #e6e9f0;
+
+  --text-default: #0a0f1a;
+  --text-muted: #272f43;
+
+  --link-color: #0b8a60;
+  --link-hover: #065f46;
+}
+
+/* =========================
+   🌍 GLOBAL (já embutido)
+========================= */
+body {
+  background: var(--gray-900);
+  color: var(--text-default);
+  transition: all 0.3s ease;
 }

@@ -1,21 +1,25 @@
-import styles from './style.module.css';
+import { useTaskContext } from '../../contexts/TaskContext';
+import { getNextCycle } from '../../utils/getNextCycle';
+import { getNextCycleType } from '../../utils/getNextCycleType';
+import styles from './styles.module.css';
 
 export function Cycles() {
+  const { state } = useTaskContext();
+
+  // 1. Cria um array com o tamanho exato do ciclo atual (ex: se for 3, cria um array com 3 posições)
+  const cycleStep = Array.from({ length: state.currentCycle });
+
+  // 2. Dicionário para traduzir os tipos de ciclo para texto legível (Acessibilidade)
+  const cycleDescriptionMap = {
+    workTime: 'foco',
+    shortBreakTime: 'descanso curto',
+    longBreakTime: 'descanso longo',
+  };
+
   return (
     <div className={styles.cycles}>
       <span>Ciclos:</span>
-
-      <div className={styles.cycleDots}>
-        {/* Usamos ` ${} ${} ` para concatenar as classes do CSS Module */}
-        <span className={`${styles.cycleDot} ${styles.workTime}`}></span>
-        <span className={`${styles.cycleDot} ${styles.shortBreakTime}`}></span>
-        <span className={`${styles.cycleDot} ${styles.workTime}`}></span>
-        <span className={`${styles.cycleDot} ${styles.shortBreakTime}`}></span>
-        <span className={`${styles.cycleDot} ${styles.workTime}`}></span>
-        <span className={`${styles.cycleDot} ${styles.shortBreakTime}`}></span>
-        <span className={`${styles.cycleDot} ${styles.workTime}`}></span>
-        <span className={`${styles.cycleDot} ${styles.longBreakTime}`}></span>
-      </div>
+      <div className={styles.cycleDots}>{/* Próximo passo: o Map! */}</div>
     </div>
   );
 }
