@@ -1,0 +1,87 @@
+.genericHtml h1 {
+  font-size: 3.2rem;
+  margin-bottom: 1.6rem;
+  font-weight: 700;
+
+  /* 🌸 gradiente rosa */
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.genericHtml h2 {
+  font-size: 2.4rem;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+  color: var(--primary-light);
+}
+
+.genericHtml h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.genericHtml p {
+  font-size: 1.6rem;
+  line-height: 1.7;
+  margin-bottom: 1.6rem;
+  color: var(--text-default);
+}
+
+/* 🌸 Links mais bonitos */
+.genericHtml a {
+  color: var(--link-color);
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+  transition: 0.3s;
+}
+
+.genericHtml a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0%;
+  height: 2px;
+  background: var(--primary);
+  transition: 0.3s;
+}
+
+.genericHtml a:hover {
+  color: var(--primary-light);
+}
+
+.genericHtml a:hover::after {
+  width: 100%;
+}
+
+/* Lista mais clean */
+.genericHtml ul {
+  padding-left: 2.4rem;
+}
+
+.genericHtml li {
+  margin-bottom: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* 🖼️ Imagens mais bonitas */
+.genericHtml img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 1.6rem;
+
+  display: block;
+  margin: 2rem 0;
+
+  box-shadow: 0 8px 20px rgba(255, 92, 138, 0.15);
+  transition: 0.3s;
+}
+
+.genericHtml img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 30px rgba(255, 92, 138, 0.25);
+}
