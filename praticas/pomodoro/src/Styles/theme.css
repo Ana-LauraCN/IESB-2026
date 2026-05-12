@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --gray-100: #fff0f6;
+  --gray-200: #ffe4ec;
+  --gray-300: #ffc2d1;
+  --gray-400: #ff9eb5;
+  --gray-500: #ff7aa2;
+  --gray-600: #ff5c8a;
+  --gray-700: #cc3f6b;
+  --gray-800: #99294f;
+  --gray-900: #661a33;
+
+  /* 🌸 Rosa principal */
+  --primary-light: #ffb3c6;
+  --primary: #ff5c8a;
+  --primary-dark: #d6336c;
+
+  --link-color: #ff8fab;
+  --link-hover: #ffc2d1;
+
+  --success: #80ed99;
+  --warning: #ffe066;
+  --error: #ff4d6d;
+  --info: #a0c4ff;
+
+  --text-over-primary: #ffffff;
+  --text-over-primary-dark: #ffe4ec;
+  --text-over-primary-light: #661a33;
+  --text-over-success: #132a13;
+  --text-over-warning: #5c3d00;
+  --text-over-error: #ffffff;
+  --text-over-info: #001d3d;
+
+  --text-default: #fff0f6;
+  --text-muted: #ffc2d1;
+
+  --disabled: #99294f;
+  --text-disabled: #ff9eb5;
+
+  /* 🔔 Toastify */
+  --toastify-color-light: var(--text-default);
+  --toastify-color-dark: var(--text-default);
+  --toastify-color-info: var(--info);
+  --toastify-color-success: var(--success);
+  --toastify-color-warning: var(--warning);
+  --toastify-color-error: var(--error);
+  --toastify-text-color-light: #661a33;
+  --toastify-text-color-dark: #fff0f6;
+  --toastify-color-progress-light: var(--primary);
+  --toastify-color-progress-dark: var(--primary);
+}
+
+:root[data-theme='light'] {
+  --gray-100: #661a33;
+  --gray-200: #99294f;
+  --gray-300: #cc3f6b;
+  --gray-400: #ff5c8a;
+  --gray-500: #ff7aa2;
+  --gray-600: #ff9eb5;
+  --gray-700: #ffc2d1;
+  --gray-800: #ffe4ec;
+  --gray-900: #fff0f6;
+
+  --text-default: #661a33;
+  --text-muted: #cc3f6b;
+
+  --link-color: #d6336c;
+  --link-hover: #ff8fab;
+
+  /* 🔔 Toastify claro */
+  --toastify-text-color-light: #fff0f6;
+  --toastify-text-color-dark: #fff0f6;
+}

@@ -1,0 +1,23 @@
+.container {
+  font-size: clamp(8rem, 30vw, 16rem);
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.2;
+
+  /* 🌸 Gradiente rosa */
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* ✨ Glow suave */
+  text-shadow: 0 4px 20px rgba(255, 92, 138, 0.3);
+
+  /* 💖 Animação leve */
+  transition: 0.3s ease;
+}
+
+/* Efeito hover fofinho */
+.container:hover {
+  transform: scale(1.03);
+  text-shadow: 0 6px 30px rgba(255, 92, 138, 0.5);
+}

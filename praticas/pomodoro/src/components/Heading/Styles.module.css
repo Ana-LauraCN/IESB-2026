@@ -1,0 +1,23 @@
+.heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2.4rem;
+
+  padding: 1.6rem 2.4rem;
+  border-radius: 1.6rem;
+
+  /* fundo suave */
+  background: rgba(255, 92, 138, 0.08);
+
+  /* ✨ glow leve */
+  box-shadow: 0 4px 15px rgba(255, 92, 138, 0.1);
+
+  transition: 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+.heading:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 92, 138, 0.2);
+}

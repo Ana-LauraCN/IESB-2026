@@ -1,0 +1,52 @@
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+}
+
+/* botão do menu */
+.menuLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+
+  /* 🌸 gradiente rosa */
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: var(--text-over-primary);
+
+  padding: 1.2rem;
+  border-radius: 1.2rem;
+
+  /* ✨ sombra fofinha */
+  box-shadow: 0 4px 12px rgba(255, 92, 138, 0.25);
+
+  transition: 0.25s ease;
+}
+
+/* ícone */
+.menuLink svg {
+  width: 2.4rem;
+  height: 2.4rem;
+
+  transition: 0.25s ease;
+}
+
+/* 🌸 hover bonito */
+.menuLink:hover {
+  transform: translateY(-3px) scale(1.05);
+  filter: brightness(1.1);
+  box-shadow: 0 8px 20px rgba(255, 92, 138, 0.4);
+}
+
+/* clique */
+.menuLink:active {
+  transform: scale(0.95);
+}
+
+/* efeito no ícone */
+.menuLink:hover svg {
+  transform: scale(1.1);
+}
