@@ -1,0 +1,50 @@
+.button {
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 24rem;
+
+  padding: 1.2rem;
+
+  border-radius: 1.6rem;
+
+  margin: 4.8rem 0;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+
+  box-shadow: 0 0.8rem 2rem rgba(255, 141, 199, 0.2);
+}
+
+.button svg {
+  width: 3.2rem;
+  height: 3.2rem;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 1.2rem 2.5rem rgba(255, 141, 199, 0.3);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.green {
+  background: linear-gradient(135deg, #ff8dc7, #cba6f7);
+
+  color: #ffffff;
+}
+
+.red {
+  background: linear-gradient(135deg, #ff8aa5, #fb7185);
+
+  color: #ffffff;
+}

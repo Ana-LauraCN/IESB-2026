@@ -1,0 +1,46 @@
+.input {
+  background-color: #ffffff;
+
+  text-align: center;
+
+  font-size: 1.8rem;
+  font-weight: 500;
+
+  padding: 1rem;
+
+  color: #4a2c63;
+
+  outline: none;
+
+  border: 0.2rem solid #f8d7ea;
+  border-radius: 1.2rem;
+
+  transition: all 0.3s ease;
+
+  box-shadow: 0 0.4rem 1rem rgba(255, 141, 199, 0.08);
+}
+
+.input:focus {
+  border-color: #ff8dc7;
+
+  box-shadow: 0 0 0 0.4rem rgba(255, 141, 199, 0.15);
+
+  transform: translateY(-2px);
+}
+
+.input::placeholder {
+  color: #b38fb9;
+
+  font-size: 1.4rem;
+  font-style: italic;
+}
+
+.input:disabled {
+  background: #fff5fb;
+
+  border-color: #f3d7e7;
+
+  color: #b38fb9;
+
+  cursor: not-allowed;
+}

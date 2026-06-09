@@ -1,0 +1,44 @@
+.cycles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 1.6rem;
+}
+
+.cycleDots {
+  display: flex;
+  gap: 1rem;
+}
+
+.cycleDot {
+  width: 2rem;
+  height: 2rem;
+
+  border-radius: 50%;
+
+  background-color: #f8d7ea;
+
+  border: 2px solid #ffffff;
+
+  box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+.workTime {
+  background: #ffb3d9; /* rosa bebê */
+}
+
+.shortBreakTime {
+  background: #cba6f7; /* lilás */
+}
+
+.longBreakTime {
+  background: #a5d8ff; /* azul pastel */
+}
+
+.cycleDot:hover {
+  transform: scale(1.15);
+}

@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 2rem;
+
+  text-align: center;
+
+  padding: 2rem;
+}
+
+.buttonsContainer {
+  display: flex;
+  gap: 1.6rem;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+}
+
+.buttonsContainer button {
+  min-width: auto;
+
+  margin: 0;
+
+  padding: 1rem 1.6rem;
+
+  border-radius: 1.4rem;
+
+  box-shadow: 0 0.6rem 1.6rem rgba(255, 141, 199, 0.15);
+
+  transition: all 0.3s ease;
+}
+
+.buttonsContainer button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 1rem 2rem rgba(255, 141, 199, 0.25);
+}
+
+.buttonsContainer svg {
+  width: 1.8rem;
+  height: 1.8rem;
+}

@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ===== TEMA CLARO ===== */
+
+  --gray-100: #fff8fc;
+  --gray-200: #fff0f8;
+  --gray-300: #f8d7ea;
+  --gray-400: #e7c3f3;
+  --gray-500: #c59fd6;
+  --gray-600: #b38fb9;
+  --gray-700: #9b7ca8;
+  --gray-800: #ffffff;
+  --gray-900: #fff8fc;
+
+  --primary-light: #ffc2df;
+  --primary: #ff8dc7;
+  --primary-dark: #ff6fb5;
+
+  --link-color: #ec7ab7;
+  --link-hover: #c084fc;
+
+  --success: #86efac;
+  --warning: #fde68a;
+  --error: #fb7185;
+  --info: #c084fc;
+
+  --text-default: #4a2c63;
+  --text-muted: #9b7ca8;
+
+  --text-over-primary: #ffffff;
+  --text-over-primary-dark: #ffffff;
+  --text-over-primary-light: #4a2c63;
+
+  --text-over-success: #24412d;
+  --text-over-warning: #5c4813;
+  --text-over-error: #ffffff;
+  --text-over-info: #ffffff;
+
+  --disabled: #e7c3f3;
+  --text-disabled: #b38fb9;
+
+  /* Toastify */
+  --toastify-color-light: #ffffff;
+  --toastify-color-dark: #321f3d;
+  --toastify-color-info: var(--info);
+  --toastify-color-success: var(--success);
+  --toastify-color-warning: var(--warning);
+  --toastify-color-error: var(--error);
+
+  --toastify-text-color-light: #4a2c63;
+  --toastify-text-color-dark: #fff7fb;
+
+  --toastify-color-progress-light: var(--primary);
+  --toastify-color-progress-dark: var(--primary);
+}
+
+/* ===== TEMA ESCURO ===== */
+
+:root[data-theme='dark'] {
+  --gray-100: #fff8fc;
+  --gray-200: #f6dff4;
+  --gray-300: #e8c8ee;
+  --gray-400: #c9a8d8;
+  --gray-500: #9b7ca8;
+  --gray-600: #6b4c85;
+  --gray-700: #4a2c63;
+  --gray-800: #321f3d;
+  --gray-900: #1c1028;
+
+  --primary-light: #f9a8d4;
+  --primary: #ec7ab7;
+  --primary-dark: #db5fa4;
+
+  --link-color: #f9a8d4;
+  --link-hover: #c084fc;
+
+  --success: #86efac;
+  --warning: #fde68a;
+  --error: #fb7185;
+  --info: #c084fc;
+
+  --text-default: #fff7fb;
+  --text-muted: #d9b8e8;
+
+  --text-over-primary: #ffffff;
+  --text-over-primary-dark: #ffffff;
+  --text-over-primary-light: #4a2545;
+
+  --text-over-success: #24412d;
+  --text-over-warning: #5c4813;
+  --text-over-error: #ffffff;
+  --text-over-info: #ffffff;
+
+  --disabled: #3b2847;
+  --text-disabled: #9b7ca8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+
+  font-size: 1.6rem;
+
+  background: var(--gray-900);
+
+  color: var(--text-default);
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
