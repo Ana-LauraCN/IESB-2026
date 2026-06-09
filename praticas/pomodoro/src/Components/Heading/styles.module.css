@@ -2,5 +2,18 @@
   display: flex;
   justify-content: center;
   align-items: center;
+
   gap: 2.4rem;
+
+  color: #6b4c85;
+
+  margin-bottom: 1.6rem;
+
+  text-shadow: 0 2px 8px rgba(255, 141, 199, 0.2);
+}
+
+.heading svg {
+  color: #ff8dc7;
+
+  filter: drop-shadow(0 0 6px rgba(255, 141, 199, 0.3));
 }

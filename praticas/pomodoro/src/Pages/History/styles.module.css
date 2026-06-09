@@ -2,6 +2,18 @@
   min-width: auto;
   margin: 0;
   padding: 1rem;
+
+  border-radius: 1.2rem;
+
+  background: linear-gradient(135deg, #ff8dc7, #cba6f7);
+  color: #ffffff;
+
+  box-shadow: 0 0.6rem 1.6rem rgba(255, 141, 199, 0.25);
+}
+
+.buttonContainer button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 1rem 2rem rgba(255, 141, 199, 0.35);
 }
 
 .buttonContainer button svg {
@@ -11,36 +23,46 @@
 
 .responsiveTable {
   overflow-x: auto;
-  border-radius: 0.8rem;
+  border-radius: 1.6rem;
+
+  border: 0.2rem solid #f8d7ea;
+
+  box-shadow: 0 1rem 3rem rgba(236, 122, 183, 0.12);
 }
 
 .responsiveTable table {
   width: 100%;
   min-width: 64rem;
+
   font-size: 1.6rem;
   border-collapse: collapse;
+
+  color: #4a2c63;
 }
 
 .responsiveTable th {
-  background-color: var(--gray-600);
+  background-color: #ffeaf5;
+  color: #6b4c85;
 }
 
 .responsiveTable td {
-  background-color: var(--gray-800);
+  background-color: #ffffff;
+  color: #4a2c63;
 }
 
 .responsiveTable th,
 .responsiveTable td {
-  border-bottom: 0.2rem solid var(--gray-700);
+  border-bottom: 0.2rem solid #f8d7ea;
   text-align: left;
   padding: 1.6rem;
 }
 
 .thSort {
   cursor: pointer;
-  transition: all 0.1s ease-in-out;
+  transition: all 0.2s ease;
 }
 
 .thSort:hover {
-  filter: brightness(80%);
+  background-color: #fff0f8;
+  color: #ec7ab7;
 }

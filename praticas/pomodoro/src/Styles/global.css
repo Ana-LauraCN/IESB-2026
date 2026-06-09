@@ -1,297 +1,122 @@
-/* Reset moderno */
-*,
-*::before,
-*::after {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* =========================
-   🎨 PALETA ROSA E ROXO
-========================= */
-
-:root {
-  --primary: #c084fc;
-  --primary-light: #e879f9;
-
-  --secondary: #f9a8d4;
-
-  --gray-900: #1a1026;
-  --gray-850: #241333;
-  --gray-800: #2d1b3d;
-  --gray-700: #4a2c63;
-  --gray-600: #6b4c85;
-
-  --text-default: #fff7fb;
-  --text-muted: #d9b8e8;
-  --text-over-primary: #ffffff;
-}
-
-/* =========================
-   ☀️ TEMA LIGHT
-========================= */
-
-:root[data-theme='light'] {
-  --primary: #c084fc;
-  --primary-light: #e879f9;
-
-  --secondary: #ec4899;
-
-  --gray-900: #ffffff;
-  --gray-850: #faf5ff;
-  --gray-800: #f3e8ff;
-  --gray-700: #d8b4fe;
-  --gray-600: #8b5cf6;
-
-  --text-default: #241333;
-  --text-muted: #6b4c85;
-  --text-over-primary: #ffffff;
-}
-
-/* Base */
 html {
   font-size: 62.5%;
-  scroll-behavior: smooth;
 }
 
 body {
-  font-family:
-    'Poppins',
-    system-ui,
-    -apple-system,
-    sans-serif;
-
+  font-family: 'Poppins', sans-serif;
   font-size: 1.6rem;
-  line-height: 1.6;
 
-  background:
-    radial-gradient(
-      circle at 20% 20%,
-      rgba(249, 168, 212, 0.16),
-      transparent 35%
-    ),
-    radial-gradient(
-      circle at 80% 80%,
-      rgba(192, 132, 252, 0.18),
-      transparent 40%
-    ),
-    var(--gray-900);
-
+  background: var(--gray-900);
   color: var(--text-default);
 
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
+  min-height: 100vh;
 
   transition:
-    background 0.3s ease,
+    background-color 0.3s ease,
     color 0.3s ease;
 }
 
-/* Layout */
-.container-fluid {
-  width: 100%;
-  padding: 0 2.4rem;
-  margin: 0 auto;
+button,
+input,
+textarea,
+select {
+  font: inherit;
 }
 
-/* =========================
-   📦 FORM
-========================= */
+.container-fluid {
+  width: 100%;
+}
 
 .form {
   display: flex;
-  flex-direction: column;
-  align-items: stretch;
+  align-items: center;
   justify-content: center;
+  flex-direction: column;
 
-  gap: 2rem;
+  gap: 3.2rem;
+
+  width: 100%;
+}
+
+.formRow {
   width: 100%;
   max-width: 42rem;
 
-  margin: 0 auto;
-  padding: 3.2rem;
-
-  border-radius: 1.8rem;
-
-  background: rgba(45, 27, 61, 0.92);
-
-  border: 1px solid rgba(249, 168, 212, 0.16);
-
-  box-shadow:
-    0 12px 40px rgba(0, 0, 0, 0.35),
-    0 4px 18px rgba(192, 132, 252, 0.14);
-
-  backdrop-filter: blur(14px);
-
-  animation: fadeIn 0.4s ease;
-
-  transition:
-    background 0.3s ease,
-    border 0.3s ease;
-}
-
-/* Form no tema claro */
-:root[data-theme='light'] .form {
-  background: rgba(255, 255, 255, 0.95);
-
-  border: 1px solid rgba(192, 132, 252, 0.18);
-
-  box-shadow:
-    0 12px 40px rgba(192, 132, 252, 0.12),
-    0 4px 18px rgba(236, 72, 153, 0.08);
-}
-
-/* Linha */
-.formRow {
   display: flex;
   flex-direction: column;
-  width: 100%;
-  gap: 0.8rem;
+
+  gap: 1.6rem;
+
+  background: var(--gray-800);
+
+  border: 2px solid var(--gray-300);
+  border-radius: 2.4rem;
+
+  padding: 3rem;
+
+  box-shadow: 0 15px 40px rgba(255, 141, 199, 0.2);
 }
 
-/* Label */
-.formRow label {
-  font-size: 1.3rem;
-  font-weight: 500;
-  color: var(--text-muted);
-}
-
-/* Inputs */
-.form input,
-.form select,
-.form textarea {
+.formRow input {
   width: 100%;
-  height: 4.6rem;
 
-  padding: 0 1.4rem;
+  padding: 1.4rem;
 
-  border-radius: 1rem;
-  border: 1px solid var(--gray-700);
+  border: 2px solid var(--gray-300);
+  border-radius: 1.4rem;
 
-  background: rgba(26, 16, 38, 0.9);
-
+  background: var(--gray-800);
   color: var(--text-default);
 
-  transition:
-    border-color 0.2s ease,
-    box-shadow 0.2s ease,
-    background 0.2s ease;
+  outline: none;
+
+  transition: all 0.3s ease;
 }
 
-/* Inputs no tema claro */
-:root[data-theme='light'] .form input,
-:root[data-theme='light'] .form select,
-:root[data-theme='light'] .form textarea {
-  background: #ffffff;
-
-  border: 1px solid #d8b4fe;
-
-  color: #241333;
-}
-
-/* Textarea */
-.form textarea {
-  height: auto;
-  min-height: 12rem;
-  padding: 1.2rem 1.4rem;
-  resize: vertical;
-}
-
-/* Placeholder */
-.form input::placeholder,
-.form textarea::placeholder {
+.formRow input::placeholder {
   color: var(--text-muted);
 }
 
-/* Hover */
-.form input:hover,
-.form select:hover,
-.form textarea:hover {
-  border-color: rgba(249, 168, 212, 0.45);
+.formRow input:focus {
+  border-color: var(--primary);
+
+  box-shadow: 0 0 0 4px rgba(255, 141, 199, 0.2);
+
+  transform: translateY(-2px);
 }
 
-/* Focus */
-.form input:focus,
-.form select:focus,
-.form textarea:focus {
-  outline: none;
-
-  border-color: var(--secondary);
-
-  background: rgba(26, 16, 38, 1);
-
-  box-shadow:
-    0 0 0 3px rgba(249, 168, 212, 0.14),
-    0 0 20px rgba(192, 132, 252, 0.18);
-}
-
-/* Focus no tema claro */
-:root[data-theme='light'] .form input:focus,
-:root[data-theme='light'] .form select:focus,
-:root[data-theme='light'] .form textarea:focus {
-  background: #ffffff;
-
-  box-shadow:
-    0 0 0 3px rgba(192, 132, 252, 0.18),
-    0 0 18px rgba(236, 72, 153, 0.12);
-}
-
-/* =========================
-   🔘 BOTÕES
-========================= */
-
-.form button {
+.formRow button {
   width: 100%;
-  height: 4.8rem;
+
+  padding: 1.4rem;
 
   border: none;
-  border-radius: 1rem;
+  border-radius: 1.4rem;
 
-  font-size: 1.5rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-
-  cursor: pointer;
-
-  background: linear-gradient(135deg, #f9a8d4, #c084fc);
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
 
   color: var(--text-over-primary);
 
-  box-shadow: 0 10px 24px rgba(192, 132, 252, 0.32);
+  font-size: 1.6rem;
+  font-weight: 700;
 
-  transition:
-    transform 0.2s ease,
-    filter 0.2s ease,
-    box-shadow 0.2s ease;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
 }
 
-/* Hover */
-.form button:hover {
-  transform: translateY(-2px);
+.formRow button:hover {
+  transform: translateY(-3px) scale(1.02);
 
-  filter: brightness(1.05);
-
-  box-shadow: 0 14px 28px rgba(249, 168, 212, 0.38);
+  box-shadow: 0 10px 25px rgba(255, 141, 199, 0.35);
 }
 
-/* Active */
-.form button:active {
-  transform: translateY(0);
-}
-
-/* =========================
-   ✨ ANIMAÇÕES
-========================= */
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.formRow button:active {
+  transform: scale(0.98);
 }
